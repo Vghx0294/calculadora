@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora Pro - Vitor Hugo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="iphone">
+        <div class="screen">
+            <div class="app-title">VITOR HUGO DESIGN</div>
+            <div id="display">0</div>
+        </div>
+
+        <div class="grid">
+            <button class="util" onclick="clearAll()">AC</button>
+            <button class="util" onclick="showAbout()">?</button>
+            <button class="util" onclick="backspace()">⌫</button>
+            <button class="op" onclick="setOp('/')">÷</button>
+
+            <button class="num" onclick="press('7')">7</button>
+            <button class="num" onclick="press('8')">8</button>
+            <button class="num" onclick="press('9')">9</button>
+            <button class="op" onclick="setOp('*')">×</button>
+
+            <button class="num" onclick="press('4')">4</button>
+            <button class="num" onclick="press('5')">5</button>
+            <button class="num" onclick="press('6')">6</button>
+            <button class="op" onclick="setOp('-')">-</button>
+
+            <button class="num" onclick="press('1')">1</button>
+            <button class="num" onclick="press('2')">2</button>
+            <button class="num" onclick="press('3')">3</button>
+            <button class="op" onclick="setOp('+')">+</button>
+
+            <button class="num" style="grid-column: span 2; width: 140px; border-radius: 40px;" onclick="press('0')">0</button>
+            <button class="num" onclick="press('.')">,</button>
+            <button class="equal" onclick="calc()">=</button>
+        </div>
+        <div class="home-bar"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
